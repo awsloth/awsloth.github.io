@@ -55,14 +55,9 @@ To see an archive of the songs I have previously added, see here:
 
 I recently finished:
 
-- Riverdale
+- Adults (it's soooo good)
 
 I have recently been enjoying:
 
 - Twin Peaks
 - Silo
-- Spider-man: Brand New Day
-
-I will be watching:
-
-- V for Vendetta (on Nov 5th of course!)

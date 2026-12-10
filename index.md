@@ -14,10 +14,10 @@ type: index
     <div class="home-block">
         <div class="block-title"> About Me </div>
             <p>
-                I am a PhD student in the Mathematical Foundations of Computation group at Bath, supervised by Pedro H. Azevado de Amorim. The title of my project is "Explorations in Synthetic Domain Theory" I am excited to do more research in a field I enjoy learning more about and playing with! My current interests include category theory, programming language theory and domain theory, all of which I hope to explore (in some part) in my time at Bath.
+                I am a PhD student in the Mathematical Foundations of Computation group at Bath, supervised by <a href="https://pedrohaa.github.io/">Pedro H. Azevado de Amorim</a> and <a href="https://gam23atbathdotac.uk/">Guy McCusker</a>. I work in category theory, semantics and (synthetic) domain theory.
             </p>
             <p>
-                Outside of research I enjoy doing fibre crafts (crochet and knitting), reading (when I can) and watching sports (ice hockey and baseball). I also play celeste sometimes :)
+                Outside of research I enjoy doing fibre crafts (crochet, knitting and embroidery), reading (when I can) and watching sports (ice hockey and baseball). I also play celeste sometimes :)
             </p>
             <p>
             <a href="https://sigbovik.org/2025/proceedings.pdf#page=288">Floorplan</a> a fun paper my friends, <a href="https://deltzabar.github.io/">Sof</a> and <a href="https://piturnah.xyz/">Peter</a>, and I submitted to SIGBOVIK.

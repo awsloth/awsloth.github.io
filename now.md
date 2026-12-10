@@ -7,8 +7,7 @@ description: Now page of Anna's website
 
 I am currently
 
-- starting my PhD!
 - reading a lot of things about category theory
-- settling in to my new flat
-- doing some embroidery
-- trying to read 26 books in a year (again!)
+- working on one of my first results
+- reading the whole of the hunger games series (including prequels)--something I have never done before
+- very excited to have a nice big christmas break
